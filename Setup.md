@@ -4,6 +4,8 @@ For user configuration use environment variable `EVODOC_CONFIG_FILE`, this speci
 
 
 ## Debian server setup
+### Flask server setup
+[pick one](http://flask.pocoo.org/docs/1.0/deploying/wsgi-standalone/)
 
 ### Database setup
 setup sqlite3 or postgresql  
